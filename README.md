@@ -6,6 +6,7 @@
 ![MCP](https://img.shields.io/badge/MCP-server-6f42c1)
 ![ChatGPT Apps SDK](https://img.shields.io/badge/ChatGPT%20Apps%20SDK-widget-10A37F)
 ![WHOOP API](https://img.shields.io/badge/WHOOP-API-111111)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A ChatGPT Apps SDK project that connects WHOOP health tracker data to ChatGPT through a remote MCP server and renders an interactive WHOOP dashboard widget in ChatGPT.
 
@@ -216,7 +217,6 @@ Production hosting should include:
 
 Before publishing:
 
-- Choose and add a `LICENSE` file.
 - Confirm `.env` is not staged.
 - Replace any local tunnel URLs in docs or examples with placeholders.
 - Run `npm run check`.
@@ -225,4 +225,4 @@ Before publishing:
 
 ## License
 
-No license has been selected yet. Add a `LICENSE` file before publishing publicly.
+MIT. See [LICENSE](LICENSE).

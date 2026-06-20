@@ -2,6 +2,7 @@
   "name": "@whoop-chatgpt-app/web",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "esbuild src/main.tsx --bundle --format=esm --minify --define:process.env.NODE_ENV=\\\"production\\\" --outdir=dist --entry-names=whoop-widget --loader:.css=css",
