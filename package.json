@@ -1,0 +1,20 @@
+{
+  "name": "whoop-chatgpt-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ChatGPT Apps SDK scaffold for connecting WHOOP health data to ChatGPT.",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace web && npm run build --workspace server",
+    "check": "npm run check --workspace web && npm run check --workspace server",
+    "dev": "npm run dev --workspace server",
+    "start": "npm run start --workspace server"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

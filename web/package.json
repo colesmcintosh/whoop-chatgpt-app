@@ -1,0 +1,20 @@
+{
+  "name": "@whoop-chatgpt-app/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.tsx --bundle --format=esm --minify --define:process.env.NODE_ENV=\\\"production\\\" --outdir=dist --entry-names=whoop-widget --loader:.css=css",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.8.0"
+  }
+}
